@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Color Collidex</title>
+  <style>
+    :root {
+      --bg: #070b1a;
+      --surface: #0e152d;
+      --surface-alt: #131c3a;
+      --border: rgba(110, 231, 255, 0.18);
+      --text: #eaf2ff;
+      --muted: #9fb0d3;
+      --accent-cyan: #5ce1e6;
+      --accent-magenta: #ff4ecd;
+      --accent-gold: #ffd166;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(92, 225, 230, 0.10), transparent 40%),
+        radial-gradient(circle at 85% 15%, rgba(255, 78, 205, 0.10), transparent 42%),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 24px;
+      margin-bottom: 24px;
+      background: linear-gradient(135deg, rgba(14, 21, 45, 0.96), rgba(19, 28, 58, 0.92));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      background: linear-gradient(90deg, var(--accent-cyan), #ffffff 55%, var(--accent-magenta));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .brand-sub {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: rgba(7, 11, 26, 0.75);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: linear-gradient(135deg, rgba(92, 225, 230, 0.22), rgba(255, 78, 205, 0.22));
+      color: var(--text);
+      box-shadow: inset 0 0 0 1px rgba(92, 225, 230, 0.45);
+    }
+
+    .lang-btn:focus-visible {
+      outline: 2px solid var(--accent-cyan);
+      outline-offset: 2px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      font-weight: 650;
+      color: var(--accent-cyan);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .meta-pill {
+      display: inline-block;
+      font-size: 0.82rem;
+      color: var(--accent-gold);
+      background: rgba(255, 209, 102, 0.10);
+      border: 1px solid rgba(255, 209, 102, 0.28);
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 14px;
+    }
+
+    .placeholder {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background: rgba(255, 209, 102, 0.12);
+      border: 1px dashed rgba(255, 209, 102, 0.45);
+      color: var(--accent-gold);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+    }
+
+    .callout {
+      background: var(--surface-alt);
+      border-left: 3px solid var(--accent-magenta);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-top: 10px;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    a {
+      color: var(--accent-cyan);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    footer {
+      margin-top: 26px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    html[data-lang="en"] [data-lang="de"] {
+      display: none;
+    }
+
+    html[data-lang="de"] [data-lang="en"] {
+      display: none;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 16px 12px 48px;
+      }
+
+      header,
+      .card {
+        padding: 18px 16px;
+      }
+
+      .brand-title {
+        font-size: 1.35rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="brand">
+        <h1 class="brand-title">Color Collidex</h1>
+        <span class="brand-sub" data-lang="en">Privacy Policy &bull; <code>com.colorcollidex.app</code></span>
+        <span class="brand-sub" data-lang="de">Datenschutzerkl&auml;rung &bull; <code>com.colorcollidex.app</code></span>
+      </div>
+
+      <div class="lang-toggle" role="group" aria-label="Language selection">
+        <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false">Deutsch</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH VERSION -->
+    <section data-lang="en" aria-label="English Privacy Policy">
+      <div class="card">
+        <span class="meta-pill">Effective Date: December 10, 2026</span>
+        <h2>1. Overview &amp; Controller</h2>
+        <p>
+          This Privacy Policy explains how <strong>Color Collidex</strong> (package ID:
+          <code>com.colorcollidex.app</code>) handles information when you use the mobile game on Android.
+        </p>
+        <p><strong>Controller / Developer Contact:</strong></p>
+        <ul>
+          <li>Name / Entity: <span class="placeholder">[Elke Kathleen Dusin / Tolle-Kleid.de]</span></li>
+          <li>Address: <span class="placeholder">[Mittelstr. 12a / Potsdam]</span></li>
+          <li>Email: <span class="placeholder">[dev@tolles-kleid.de]</span></li>
+        </ul>
+        <p>
+          Color Collidex does not require user registration or login, and we do not operate our own backend servers
+          to store player profiles.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>2. Local App Data (SharedPreferences &amp; Device Storage)</h2>
+        <p>
+          To provide core gameplay features and save your preferences, Color Collidex stores the following data
+          strictly locally on your device using Android <code>SharedPreferences</code>:
+        </p>
+        <ul>
+          <li>Highscores and game statistics</li>
+          <li>Audio settings (music and sound effects volume, soundtrack selection and playback mode)</li>
+          <li>Language preference and control settings</li>
+          <li>Selected ship skin</li>
+          <li>Locally cached in-app purchase entitlements (e.g., Remove Ads, unlocked skins, unlocked soundtracks)</li>
+        </ul>
+        <p>
+          If you unlock and export a soundtrack MP3 file, the file is saved locally into your device&rsquo;s
+          <code>Music/Color Collidex</code> directory via Android MediaStore. This data never leaves your device
+          and is not transmitted to the developer.
+        </p>
+        <p>
+          <strong>Legal basis:</strong> Art. 6(1)(b) GDPR (provision of the app) and Art. 6(1)(f) GDPR (legitimate
+          interest in storing local user settings). You can delete this data at any time by clearing the app&rsquo;s
+          storage in Android Settings or uninstalling the app.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>3. Advertising (Google AdMob &amp; Google UMP Consent SDK)</h2>
+        <p>
+          Unless you purchase the <em>Remove Ads</em> upgrade, Color Collidex displays banner advertisements via
+          <strong>Google AdMob</strong>, a service provided by Google LLC / Google Ireland Limited (Gordon House,
+          Barrow Street, Dublin 4, Ireland).
+        </p>
+        <p>
+          Depending on your region and consent choices, AdMob may collect and process:
+        </p>
+        <ul>
+          <li>Device and advertising identifiers (such as the Android Advertising ID)</li>
+          <li>IP address (used for coarse geographic location, ad delivery, and fraud prevention)</li>
+          <li>Device information, app interaction data, and crash/performance diagnostics related to ad rendering</li>
+        </ul>
+        <p>
+          We use the <strong>Google User Messaging Platform (UMP) Consent SDK</strong> to obtain and manage your
+          privacy preferences in accordance with applicable regulations (such as GDPR / EEA &amp; UK laws):
+        </p>
+        <ul>
+          <li>
+            <strong>Personalized Ads:</strong> Shown only if you actively give consent (Art. 6(1)(a) GDPR).
+          </li>
+          <li>
+            <strong>Non-Personalized / Limited Ads:</strong> Shown if you do not consent to personalized advertising.
+            Non-personalized ads still rely on contextual signals and technical identifiers for frequency capping,
+            aggregated reporting, and fraud prevention.
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>Changing or Withdrawing Consent:</strong> You can review, change, or withdraw your advertising
+          consent at any time directly inside the app under
+          <strong>Settings &rarr; Privacy / Ad Consent</strong>. You can also reset or delete your Advertising ID in
+          your Android device settings.
+        </div>
+        <p style="margin-top: 12px;">
+          Further information on how Google processes data is available in the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+          and
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>4. In-App Purchases (Google Play Billing)</h2>
+        <p>
+          Color Collidex offers optional non-consumable in-app purchases (Remove Ads, Ship Skins, and Soundtracks).
+          All payments, tax calculations, and purchase restorations are processed exclusively by
+          <strong>Google Play Billing</strong> (Google LLC / Google Ireland Limited).
+        </p>
+        <p>
+          The developer does not receive or store your payment card details, bank information, or billing address.
+          Google Play shares only purchase confirmation and entitlement tokens with the app so your unlocked items
+          can be verified and restored across reinstallations.
+        </p>
+        <p>
+          <strong>Legal basis:</strong> Art. 6(1)(b) GDPR (performance of a contract / digital purchase fulfillment).
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>5. Target Audience (13+ Only)</h2>
+        <p>
+          Color Collidex is designed for a general audience aged <strong>13 years and older</strong> and is
+          <strong>not directed at children under the age of 13</strong> (or under the equivalent minimum age of digital
+          consent in your jurisdiction). We do not knowingly collect personal data from children under 13. If you
+          believe a child has provided personal data, please contact us at
+          <span class="placeholder">[Support E-Mail]</span> so we can address the issue promptly.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>6. International Data Transfers &amp; Retention</h2>
+        <p>
+          Because Google LLC operates globally, data processed by Google AdMob or Google Play Billing may be
+          transferred to and processed in countries outside the European Economic Area (including the United States).
+          Google relies on appropriate safeguards such as the EU-U.S. Data Privacy Framework and Standard Contractual
+          Clauses.
+        </p>
+        <p>
+          Local app data remains on your device until you clear app storage or uninstall Color Collidex. Data
+          processed by Google is retained according to Google&rsquo;s retention policies.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>7. Your Rights (GDPR &amp; Applicable Privacy Laws)</h2>
+        <p>
+          Under the GDPR (and similar applicable laws), you have the following rights regarding personal data:
+        </p>
+        <ul>
+          <li>Right of access (Art. 15 GDPR)</li>
+          <li>Right to rectification (Art. 16 GDPR)</li>
+          <li>Right to erasure (Art. 17 GDPR)</li>
+          <li>Right to restriction of processing (Art. 18 GDPR)</li>
+          <li>Right to data portability (Art. 20 GDPR)</li>
+          <li>Right to object to processing based on legitimate interests (Art. 21 GDPR)</li>
+          <li>Right to withdraw consent at any time without affecting prior lawful processing (Art. 7(3) GDPR)</li>
+          <li>Right to lodge a complaint with a competent data protection supervisory authority (Art. 77 GDPR)</li>
+        </ul>
+        <p>
+          For any privacy inquiries or requests, contact us at <span class="placeholder">[Support E-Mail]</span>.
+        </p>
+      </div>
+    </section>
+
+    <!-- GERMAN VERSION -->
+    <section data-lang="de" aria-label="Deutsche Datenschutzerklärung">
+      <div class="card">
+        <span class="meta-pill">Stand / G&uuml;ltig ab: 10. Dezember 2026</span>
+        <h2>1. &Uuml;berblick &amp; Verantwortlicher</h2>
+        <p>
+          Diese Datenschutzerkl&auml;rung informiert Sie dar&uuml;ber, welche Daten bei der Nutzung des Android-Spiels
+          <strong>Color Collidex</strong> (Paket-ID: <code>com.colorcollidex.app</code>) verarbeitet werden.
+        </p>
+        <p><strong>Verantwortlicher / Entwicklerkontakt:</strong></p>
+        <ul>
+          <li>Name / Unternehmen: <span class="placeholder">[Elke Kathleen Dusin / Tolles-Kleid.de]</span></li>
+          <li>Anschrift: <span class="placeholder">[Mittelstr. 12a / Potsdam]</span></li>
+          <li>E-Mail: <span class="placeholder">[dev@tolles-kleid.de]</span></li>
+        </ul>
+        <p>
+          Color Collidex erfordert keine Registrierung oder Anmeldung und betreibt keine eigenen Server zur
+          Speicherung von Spielerprofilen.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>2. Lokale App-Daten (SharedPreferences &amp; Ger&auml;tespeicher)</h2>
+        <p>
+          F&uuml;r den Spielbetrieb und Ihre pers&ouml;nlichen Einstellungen speichert Color Collidex die folgenden Daten
+          ausschlie&szlig;lich lokal auf Ihrem Ger&auml;t mithilfe von Android <code>SharedPreferences</code>:
+        </p>
+        <ul>
+          <li>Highscores und Spielst&auml;nde</li>
+          <li>Audio-Einstellungen (Musik- und Effektlautst&auml;rke, Soundtrack-Auswahl und Wiedergabemodus)</li>
+          <li>Spracheinstellung und Steuerungseinstellungen</li>
+          <li>Ausgew&auml;hlter Raumschiff-Skin</li>
+          <li>Lokal zwischengespeicherte Kaufberechtigungen (z.&nbsp;B. Werbung entfernen, freigeschaltete Skins und Soundtracks)</li>
+        </ul>
+        <p>
+          Wenn Sie einen gekauften Soundtrack als MP3-Datei exportieren, wird die Datei ausschlie&szlig;lich lokal
+          &uuml;ber den Android MediaStore im Ordner <code>Music/Color Collidex</code> abgelegt. Diese Daten werden
+          nicht an den Entwickler &uuml;bertragen.
+        </p>
+        <p>
+          <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der App-Funktionen) sowie Art. 6
+          Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer komfortablen lokalen Speicherung von Einstellungen). Sie
+          k&ouml;nnen diese Daten jederzeit l&ouml;schen, indem Sie in den Android-Einstellungen den App-Speicher
+          leeren oder die App deinstallieren.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>3. Werbung (Google AdMob &amp; Google UMP Consent SDK)</h2>
+        <p>
+          Sofern Sie nicht das Upgrade <em>Werbung entfernen</em> erwerben, zeigt Color Collidex Werbebanner &uuml;ber
+          <strong>Google AdMob</strong> an, einen Dienst der Google LLC bzw. Google Ireland Limited (Gordon House,
+          Barrow Street, Dublin 4, Irland).
+        </p>
+        <p>
+          Abh&auml;ngig von Ihrer Region und Ihrer Einwilligungsentscheidung kann AdMob folgende Daten verarbeiten:
+        </p>
+        <ul>
+          <li>Ger&auml;te- und Werbekennungen (z.&nbsp;B. Android-Werbe-ID)</li>
+          <li>IP-Adresse (zur groben Standortbestimmung, Anzeigenauslieferung und Betrugspr&auml;vention)</li>
+          <li>Ger&auml;teinformationen, Interaktionsdaten mit Anzeigen sowie technische Diagnose- und Leistungsdaten</li>
+        </ul>
+        <p>
+          Wir setzen das <strong>Google User Messaging Platform (UMP) Consent SDK</strong> ein, um Ihre
+          Datenschutzpr&auml;ferenzen gem&auml;&szlig; DSGVO und geltendem Recht einzuholen und zu verwalten:
+        </p>
+        <ul>
+          <li>
+            <strong>Personalisierte Werbung:</strong> Wird nur angezeigt, wenn Sie hierf&uuml;r ausdr&uuml;cklich
+            einwilligen (Art. 6 Abs. 1 lit. a DSGVO).
+          </li>
+          <li>
+            <strong>Nicht-personalisierte / eingeschr&auml;nkte Werbung:</strong> Wird angezeigt, wenn Sie keine
+            Einwilligung in personalisierte Werbung erteilen. Auch nicht-personalisierte Anzeigen nutzen kontextuelle
+            Informationen sowie technische Kennungen zur H&auml;ufigkeitsbegrenzung, Berichterstattung und
+            Betrugsbek&auml;mpfung.
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>Einwilligung jederzeit &auml;ndern oder widerrufen:</strong> Sie k&ouml;nnen Ihre
+          Werbeeinwilligung jederzeit direkt in der App unter
+          <strong>Einstellungen &rarr; Datenschutz / Werbeeinwilligung</strong> (bzw. <em>Settings &rarr; Privacy / Ad
+          Consent</em>) &uuml;berpr&uuml;fen, anpassen oder widerrufen. Zudem k&ouml;nnen Sie Ihre Werbe-ID in den
+          Android-Ger&auml;teeinstellungen zur&uuml;cksetzen oder l&ouml;schen.
+        </div>
+        <p style="margin-top: 12px;">
+          Weitere Informationen zur Datenverarbeitung durch Google finden Sie in der
+          <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener noreferrer">Datenschutzerkl&auml;rung von Google</a>
+          sowie unter
+          <a href="https://policies.google.com/technologies/partner-sites?hl=de" target="_blank" rel="noopener noreferrer">Wie Google Daten von Websites oder Apps verwendet, auf bzw. in denen unsere Dienste genutzt werden</a>.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>4. In-App-K&auml;ufe (Google Play Billing)</h2>
+        <p>
+          Color Collidex bietet optionale, nicht-verbrauchbare In-App-K&auml;ufe an (Werbung entfernen, Raumschiff-Skins
+          und Soundtracks). Die gesamte Zahlungsabwicklung sowie die Wiederherstellung von K&auml;ufen erfolgen
+          ausschlie&szlig;lich &uuml;ber <strong>Google Play Billing</strong> (Google LLC / Google Ireland Limited).
+        </p>
+        <p>
+          Der Entwickler erh&auml;lt und speichert keinerlei Kreditkarten-, Bank- oder Rechnungsdaten. Google Play
+          &uuml;bermittelt der App lediglich Kaufbest&auml;tigungen bzw. Kauf-Tokens, damit freigeschaltete Inhalte
+          bereitgestellt und nach einer Neuinstallation wiederhergestellt werden k&ouml;nnen.
+        </p>
+        <p>
+          <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserf&uuml;llung / Bereitstellung
+          digitaler Inhalte).
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>5. Zielgruppe (ab 13 Jahren)</h2>
+        <p>
+          Color Collidex richtet sich an Personen ab <strong>13 Jahren</strong> und ist
+          <strong>nicht f&uuml;r Kinder unter 13 Jahren bestimmt</strong> (bzw. unter dem jeweiligen gesetzlichen
+          Mindestalter f&uuml;r eine digitale Einwilligung). Wir erheben wissentlich keine personenbezogenen Daten von
+          Kindern unter 13 Jahren. Sollten Sie feststellen, dass ein Kind personenbezogene Daten bereitgestellt hat,
+          kontaktieren Sie uns bitte unter <span class="placeholder">[Support E-Mail]</span>.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>6. Internationale Daten&uuml;bermittlung &amp; Speicherdauer</h2>
+        <p>
+          Da Google LLC weltweit t&auml;tig ist, k&ouml;nnen Daten im Rahmen von Google AdMob oder Google Play Billing
+          auch au&szlig;erhalb des Europ&auml;ischen Wirtschaftsraums (insbesondere in den USA) verarbeitet werden.
+          Google st&uuml;tzt sich hierf&uuml;r auf geeignete Garantien wie das EU-U.S. Data Privacy Framework bzw.
+          Standardvertragsklauseln.
+        </p>
+        <p>
+          Lokale App-Daten verbleiben auf Ihrem Ger&auml;t, bis Sie den App-Speicher l&ouml;schen oder die App
+          deinstallieren. F&uuml;r von Google verarbeitete Daten gelten die jeweiligen Speicherfristen von Google.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>7. Ihre Rechte nach der DSGVO</h2>
+        <p>
+          Ihnen stehen nach der Datenschutz-Grundverordnung (DSGVO) insbesondere folgende Rechte zu:
+        </p>
+        <ul>
+          <li>Recht auf Auskunft (Art. 15 DSGVO)</li>
+          <li>Recht auf Berichtigung (Art. 16 DSGVO)</li>
+          <li>Recht auf L&ouml;schung (Art. 17 DSGVO)</li>
+          <li>Recht auf Einschr&auml;nkung der Verarbeitung (Art. 18 DSGVO)</li>
+          <li>Recht auf Daten&uuml;bertragbarkeit (Art. 20 DSGVO)</li>
+          <li>Widerspruchsrecht gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21 DSGVO)</li>
+          <li>Recht auf jederzeitigen Widerruf einer erteilten Einwilligung (Art. 7 Abs. 3 DSGVO)</li>
+          <li>Beschwerderecht bei einer zust&auml;ndigen Datenschutz-Aufsichtsbeh&ouml;rde (Art. 77 DSGVO)</li>
+        </ul>
+        <p>
+          Bei Fragen zum Datenschutz wenden Sie sich bitte an <span class="placeholder">[Support E-Mail]</span>.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <span data-lang="en">Color Collidex &bull; <code>com.colorcollidex.app</code></span>
+      <span data-lang="de">Color Collidex &bull; <code>com.colorcollidex.app</code></span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var buttons = document.querySelectorAll("[data-lang-btn]");
+
+      function setLanguage(lang) {
+        var normalized = lang === "de" ? "de" : "en";
+        root.setAttribute("data-lang", normalized);
+        root.setAttribute("lang", normalized);
+        document.title = normalized === "de"
+          ? "Datenschutzerklärung — Color Collidex"
+          : "Privacy Policy — Color Collidex";
+
+        for (var i = 0; i < buttons.length; i++) {
+          var isCurrent = buttons[i].getAttribute("data-lang-btn") === normalized;
+          buttons[i].setAttribute("aria-pressed", isCurrent ? "true" : "false");
+        }
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var queryLang = params.get("lang");
+      if (queryLang === "de" || queryLang === "en") {
+        setLanguage(queryLang);
+      } else if (navigator.language && navigator.language.toLowerCase().indexOf("de") === 0) {
+        setLanguage("de");
+      } else {
+        setLanguage("en");
+      }
+
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].addEventListener("click", function () {
+          setLanguage(this.getAttribute("data-lang-btn"));
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
